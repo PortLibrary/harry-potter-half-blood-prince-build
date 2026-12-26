@@ -1,0 +1,13 @@
+{
+  "repo": "HPHBPiOS",
+  "revision": "af47029c02e3548770896a4191ff073f1d2a7c40",
+  "title": "Harry Potter and the Half-Blood Prince",
+  "disc": "1",
+  "media": "15BE2331",
+  "files": [
+    {
+      "path": "default.xex",
+      "sha256": "95adcb795a777baf92bf60eacc70ad2a101d5950da75d5b385aad1d776acd11a"
+    }
+  ]
+}
